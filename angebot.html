@@ -11,18 +11,27 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="index.html">sport-psychologie<span>.org</span></a>
+      <a class="logo" href="index.html"><img src="https://www.sport-psychologie.org/images/logo-02.png" alt="sport-psychologie.org"></a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menü</button>
       <nav class="main-nav" id="main-nav" aria-label="Hauptnavigation">
         <ul>
-          <li><a href="index.html">Start</a></li>
-          <li><a class="active" href="angebot.html">Angebot</a></li>
-          <li><a href="ueber-mich.html">Über mich</a></li>
-          <li><a href="referenzen.html">Referenzen</a></li>
-          <li><a href="partner.html">Partner</a></li>
-          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="ueber-mich.html#uebermich">über mich</a></li>
+          <li class="has-sub">
+            <a class="active" href="angebot.html#angebot">Angebot</a>
+            <ul class="sub-menu">
+              <li><a href="angebot.html#musiker">Musik</a></li>
+              <li><a href="angebot.html#sport">Sport</a></li>
+            </ul>
+          </li>
+          <li><a href="partner.html#partner">partner</a></li>
+          <li><a href="referenzen.html">referenzen</a></li>
+          <li><a href="kontakt.html#contact_2">kontakt</a></li>
         </ul>
       </nav>
+    </div>
+    <div class="hero">
+      <h1>Angebot</h1>
     </div>
   </header>
 
@@ -32,9 +41,13 @@
       <cite>Opernsänger, anonym</cite>
     </blockquote>
 
-    <h1>Angebot</h1>
+    <h1 id="angebot">Angebot</h1>
 
-    <h2>Teams und Mannschaften</h2>
+    <h2 id="teamcoaching">Teams und Mannschaften</h2>
+    <div class="img-row">
+      <img src="https://www.sport-psychologie.org/images/team2_hochformat_cut1.jpg" alt="Team" loading="lazy">
+      <img src="https://www.sport-psychologie.org/images/team3_hochformat_cut1.jpg" alt="Mannschaft" loading="lazy">
+    </div>
     <blockquote>
       „Eine Kette ist nur so stark, wie ihr schwächstes Glied!“ - dies gilt auch für die Stärke und Geschlossenheit einer Mannschaft. Teamgeist ist kein Zufallsprodukt, sondern kann aktiv erarbeitet werden. Teamcoaching hilft Ihnen, gemeinsame Ziele zu generieren, um zusammen an einem Strang zu ziehen. Sich gegenseitig zu unterstützen und mit Schwächen konstruktiv umzugehen.
     </blockquote>
@@ -44,7 +57,10 @@
       <cite>Ballsportler, anonym</cite>
     </blockquote>
 
-    <h2>Individuelles Coaching</h2>
+    <h2 id="sport">Individuelles Coaching</h2>
+    <div class="img-row">
+      <img src="https://www.sport-psychologie.org/images/siegerpose_cut.jpg" alt="Siegerpose" loading="lazy">
+    </div>
     <p>Das individuelle Coaching bietet die Möglichkeit, gemeinsam einen ganz persönlichen Plan für eine Wettkampfvorbereitung zu erarbeiten. Themen wie Vorstartzustand, Nervosität, Konzentrationsfähigkeit unter Druck, Steigerung des Selbstbewusstseins und vieles mehr können dabei zentrale Bausteine des Coachings sein. Der Beratungsumfang richtet sich dabei ganz nach dem persönlichen Anliegen und reicht von einigen Einheiten bis zur kontinuierlichen Betreuung mit Trainingsbeobachtung und Wettkampfbetreuung.</p>
     <blockquote>
       Wettkämpfen, als würde es um nichts gehen - den eigenen Stärken vertrauen, als hätte man nie zuvor verloren - sich frei bewegen, als würde niemand zuschauen.
@@ -52,6 +68,9 @@
     </blockquote>
 
     <h2>Mentales Training für Kinder und Jugendliche</h2>
+    <div class="img-row">
+      <img src="https://www.sport-psychologie.org/images/l1006267.jpg" alt="Mentales Training für Kinder" loading="lazy">
+    </div>
     <p>Mentales Training für Kinder findet meist in Kleingruppen statt, da junge Menschen dann besonders kreativ sind und viel voneinander lernen können. Mit vielen praktischen Übungen und Spielen wird den Teilnehmern beigebracht, wie sie mentales Training in ihren (Trainings-)Alltag integrieren können. Mögliche Themen sind hier:</p>
     <ul>
       <li>Steigerung des Selbstbewusstseins</li>
@@ -67,7 +86,10 @@
       <cite>Nachwuchsleistungssportler</cite>
     </blockquote>
 
-    <h2>Mentales Training für Musiker/Sänger</h2>
+    <h2 id="musiker">Mentales Training für Musiker/Sänger</h2>
+    <div class="img-row">
+      <img src="https://www.sport-psychologie.org/images/geige.jpg" alt="Geige" loading="lazy">
+    </div>
     <p>Was für Spitzensportler schon lange zum Trainingsalltag gehört, machen sich immer mehr Musiker und Sänger zunutze: Mentales Training. In einem Eingangsgespräch lernen Sie mich und meine Arbeitsweise kennen, darauf aufbauend planen wir gemeinsam das weitere Vorgehen und entwickeln Trainings- und Lösungsmöglichkeiten. Ob Auftrittscoaching oder mentale Einheiten zum effektiveren und zeitökonomischeren Üben für Musiker: Das und vieles mehr findet in der Beratung seinen Platz.</p>
     <blockquote>
       I learned to corner my bad thoughts. They will be there, but I place them into a corner and I don`t let them enter into my body!
@@ -75,15 +97,24 @@
     </blockquote>
 
     <h2>Coach the Coach</h2>
+    <div class="img-row">
+      <img src="https://www.sport-psychologie.org/images/coach_cut.jpg" alt="Coach" loading="lazy">
+    </div>
     <p>Ihr Team läuft nicht rund und Sie wissen nicht, wie Sie das ändern können?</p>
     <p>In der Coach-the-Coach-Beratung erfahren Sie, wie Sie die Teamentwicklung am Anfang der Saison unterstützen, wie Sie Ihr eigenes Verhaltens- und Kommunikationsmuster reflektieren können, um Kommunikation sowie Konfliktlösung mit und innerhalb des Teams zu verbessern u.v.m.</p>
-    <p>Wollen Sie mehr darüber erfahren, so kontaktieren Sie mich <a href="kontakt.html">hier</a>!</p>
+    <p>Wollen Sie mehr darüber erfahren, so kontaktieren Sie mich <a href="kontakt.html#contact_2">hier</a>!</p>
     <blockquote>
       Criticize yourself! But in a positive way!
       <cite>Trainer, anonym</cite>
     </blockquote>
 
     <h2>Workshops und Seminare</h2>
+    <div class="img-row">
+      <img src="https://www.sport-psychologie.org/images/01_cut.jpg" alt="Workshop" loading="lazy">
+      <img src="https://www.sport-psychologie.org/images/02_cut.jpg" alt="Workshop" loading="lazy">
+      <img src="https://www.sport-psychologie.org/images/03_cut.jpg" alt="Workshop" loading="lazy">
+      <img src="https://www.sport-psychologie.org/images/04_cut.jpg" alt="Workshop" loading="lazy">
+    </div>
     <p>Ob Trainerfortbildungen, Workshops für Manager, oder Weiterbildungen für Psychologen – Mentales Training kann vielseitig, auch für nicht sportive Anforderungen angewandt werden. Beim „Mentalen Training für Jedermann“ werden wissenschaftliche Erkenntnisse praxisnahe vermittelt. Anhand vieler Übungen, Gruppenarbeiten und Vorträgen vermittle ich Ihnen mein Know-how.</p>
     <p>Folgende Themen biete ich beispielsweise an:</p>
     <ul>
@@ -98,18 +129,25 @@
     </ul>
 
     <h2>Online Beratung</h2>
+    <div class="img-row">
+      <img src="https://www.sport-psychologie.org/images/cut%20onlineberatung.jpg" alt="Onlineberatung" loading="lazy">
+    </div>
     <p>Ein Gespräch von face to face bietet immer noch die beste Möglichkeit eines Coachings. Manchmal ist es jedoch einfach nicht möglich. Onlineberatung hilft gerade Opernsängern, die von einem Konzert zum anderen reisen, in kontinuierlichem Kontakt zu bleiben. Aber auch Sportlern, die gerne eine mentale Einheit am Vorabend eines Wettkampfes oder ein Coaching während des Trainingslagers hätten.</p>
-    <p>Wenn Sie mich gleich online kontaktieren wollen, klicken Sie <a href="kontakt.html">hier</a>.</p>
+    <p>Wenn Sie mich gleich online kontaktieren wollen, klicken Sie <a href="kontakt.html#contact_2">hier</a>.</p>
   </main>
 
   <footer class="site-footer">
     <div class="container">
       <ul class="footer-nav">
-        <li><a href="impressum.html">Impressum</a></li>
-        <li><a href="downloads.html">Downloads</a></li>
+        <li><a href="impressum.html#impressum">Impressum</a></li>
+        <li><a href="downloads.html#downloads">Downloads</a></li>
       </ul>
       <div class="footer-contact">
         <strong>Find me on:</strong>
+        <div class="social-icons">
+          <a href="https://www.xing.com/profile/Barbara_RosanelliGraif" rel="noopener"><img src="https://www.sport-psychologie.org/images/xing-button-01_poster_.png" alt="Xing"></a>
+          <a href="https://www.facebook.com/Sportpsychologie-Barbara-Rosanelli-Graif-170567730030101/?fref=ts" rel="noopener"><img src="https://www.sport-psychologie.org/images/icon-social-media-08_poster_.png" alt="Facebook"></a>
+        </div>
         <a href="mailto:rosanelli@sport-psychologie.org">rosanelli@sport-psychologie.org</a><br>
         +43 699 815 616 15
       </div>
