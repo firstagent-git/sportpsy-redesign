@@ -11,18 +11,27 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="index.html">sport-psychologie<span>.org</span></a>
+      <a class="logo" href="index.html"><img src="https://www.sport-psychologie.org/images/logo-03-03.png" alt="sport-psychologie.org"></a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menü</button>
       <nav class="main-nav" id="main-nav" aria-label="Hauptnavigation">
         <ul>
-          <li><a href="index.html">Start</a></li>
-          <li><a href="angebot.html">Angebot</a></li>
-          <li><a href="ueber-mich.html">Über mich</a></li>
-          <li><a href="referenzen.html">Referenzen</a></li>
-          <li><a href="partner.html">Partner</a></li>
-          <li><a class="active" href="kontakt.html">Kontakt</a></li>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="ueber-mich.html#uebermich">über mich</a></li>
+          <li class="has-sub">
+            <a href="angebot.html#angebot">Angebot</a>
+            <ul class="sub-menu">
+              <li><a href="angebot.html#musiker">Musik</a></li>
+              <li><a href="angebot.html#sport">Sport</a></li>
+            </ul>
+          </li>
+          <li><a href="partner.html#partner">partner</a></li>
+          <li><a href="referenzen.html">referenzen</a></li>
+          <li><a class="active" href="kontakt.html#contact_2">kontakt</a></li>
         </ul>
       </nav>
+    </div>
+    <div class="hero">
+      <h1>Kontakt</h1>
     </div>
   </header>
 
@@ -31,24 +40,41 @@
       contact me!
     </blockquote>
 
-    <h1>Kontakt</h1>
+    <h1 id="contact_2">Kontakt</h1>
+
+    <div class="img-row">
+      <img src="https://www.sport-psychologie.org/images/contact_neu.jpg" alt="Kontakt" loading="lazy">
+    </div>
 
     <p><strong>MAG. BARBARA ROSANELLI-GRAIF</strong></p>
-    <p>
-      Engelgasse 6 | 8010 Graz<br>
-      <a href="tel:+4369981561615">+43 699 815 616 15</a><br>
-      <a href="mailto:rosanelli@sport-psychologie.org">rosanelli@sport-psychologie.org</a>
-    </p>
+    <ul class="contact-list">
+      <li>
+        <img src="https://www.sport-psychologie.org/images/spot-icon-01.svg" alt="">
+        Engelgasse 6 | 8010 Graz
+      </li>
+      <li>
+        <img src="https://www.sport-psychologie.org/images/phone-icon-01.svg" alt="">
+        <a href="tel:+4369981561615">+43 699 815 616 15</a>
+      </li>
+      <li>
+        <img src="https://www.sport-psychologie.org/images/mail-icon-01.svg" alt="">
+        <a href="mailto:rosanelli@sport-psychologie.org">rosanelli@sport-psychologie.org</a>
+      </li>
+    </ul>
   </main>
 
   <footer class="site-footer">
     <div class="container">
       <ul class="footer-nav">
-        <li><a href="impressum.html">Impressum</a></li>
-        <li><a href="downloads.html">Downloads</a></li>
+        <li><a href="impressum.html#impressum">Impressum</a></li>
+        <li><a href="downloads.html#downloads">Downloads</a></li>
       </ul>
       <div class="footer-contact">
         <strong>Find me on:</strong>
+        <div class="social-icons">
+          <a href="https://www.xing.com/profile/Barbara_RosanelliGraif" rel="noopener"><img src="https://www.sport-psychologie.org/images/xing-button-01_poster_.png" alt="Xing"></a>
+          <a href="https://www.facebook.com/Sportpsychologie-Barbara-Rosanelli-Graif-170567730030101/?fref=ts" rel="noopener"><img src="https://www.sport-psychologie.org/images/icon-social-media-08_poster_.png" alt="Facebook"></a>
+        </div>
         <a href="mailto:rosanelli@sport-psychologie.org">rosanelli@sport-psychologie.org</a><br>
         +43 699 815 616 15
       </div>
