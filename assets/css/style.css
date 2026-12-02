@@ -14,9 +14,9 @@
 
 body {
   margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 15px;
-  line-height: 1.6;
+  font-family: "Open Sans", Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 1.7;
   color: var(--color-text);
   background: var(--color-bg);
 }
@@ -85,7 +85,7 @@ img {
 
 .main-nav a {
   color: #ffffff;
-  font-size: 13px;
+  font-size: 12px;
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
@@ -136,15 +136,15 @@ img {
 
 .hero h1 {
   margin: 0 0 8px;
-  font-size: 44px;
-  font-weight: 400;
+  font-size: 42px;
+  font-weight: 300;
   line-height: 1.15;
 }
 
 .hero p {
   margin: 0;
-  font-size: 18px;
-  font-weight: 400;
+  font-size: 17px;
+  font-weight: 300;
 }
 
 /* ---------- Content ---------- */
@@ -154,21 +154,21 @@ img {
 }
 
 .page-content h1 {
-  font-size: 28px;
+  font-size: 26px;
   font-weight: 400;
   margin: 0 0 20px;
   color: var(--color-dark);
 }
 
 .page-content h2 {
-  font-size: 20px;
+  font-size: 19px;
   font-weight: 400;
   margin: 32px 0 10px;
   color: var(--color-dark);
 }
 
 .page-content h3 {
-  font-size: 16px;
+  font-size: 15px;
   margin: 20px 0 6px;
   color: var(--color-dark);
 }
@@ -324,7 +324,7 @@ blockquote cite {
   }
 
   .hero h1 {
-    font-size: 34px;
+    font-size: 32px;
   }
 }
 
@@ -360,7 +360,7 @@ blockquote cite {
   }
 
   .hero h1 {
-    font-size: 28px;
+    font-size: 26px;
   }
 
   .hero p {
